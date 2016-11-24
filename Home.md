@@ -1,1 +1,1 @@
-Welcome to the PhoneBook wiki.![hi](http://i.imgur.com/z7UP4Iu.png)
+Welcome to the PhoneBook wiki.
